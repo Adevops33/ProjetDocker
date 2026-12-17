@@ -2,4 +2,5 @@
 <p align="center">
   <img src="images/terre.gif" alt="Terre" width="300">
   <img src="images/terre.gif" alt="Terre" width="300">
+  <img src="images/terre.gif" alt="Terre" width="300">
 </p>
